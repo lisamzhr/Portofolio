@@ -2,6 +2,13 @@
   "gallery": [],
   "awards": [
     {
+      "id": "best-division-leader-bem",
+      "title": "Best Division Leader",
+      "event": "BEM FTUI",
+      "date": "Dec 2026",
+      "photos": []
+    },
+    {
       "id": "garuda-hacks-7",
       "title": "2nd place",
       "event": "Agriculture & Food Systems Track, Garuda Hacks 7.0",

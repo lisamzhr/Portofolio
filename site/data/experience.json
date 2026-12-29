@@ -1,9 +1,12 @@
 {
+  "zetheta": {
+    "highlights": [],
+    "photos": []
+  },
   "ntu-peak": {
     "highlights": [
-      "Collaborated with a student team to reduce OPD waiting time for health insurance patients at Mayapada Hospital.",
-      "Led the technical side by refactoring the internal D’Health web system, giving patients and staff real-time visibility into medical process status with limited, secure access.",
-      "Proposed an automated database check in the doctor’s prescribing workflow for pharmacy stock availability, to cut manual verification steps and delays."
+      "Proposed improvements to the D’Health website workflow to reduce insured patients’ waiting time, including an automated pharmacy stock check during prescribing to cut manual verification.",
+      "Presented the proposal and built a mock website to demonstrate the improved workflow."
     ],
     "photos": [
       { "src": "assets/experience/ntu-peak/Certificate.jpg", "caption": "Certificate" },
@@ -15,7 +18,7 @@
   },
   "digital-lab": {
     "highlights": [
-      "Deliver hands-on instruction in Algorithms & Programming, Digital System Design, and C Programming across Computer, Electrical, and Biomedical Engineering.",
+      "Deliver hands-on instruction in Algorithms & Programming, Digital Systems, C, and VHDL across Computer, Electrical, and Biomedical Engineering.",
       "Co-developed the practicum curriculum with faculty for 300+ students per cohort.",
       "Led the Algorithm and Computer Engineering Practicum (International Class), mentoring exchange students from France, Turkey, and other countries.",
       "Support the maintenance and accessibility of lab resources, including servers and FPGA systems."
@@ -39,6 +42,7 @@
   "exercise": {
     "highlights": [
       "Designed 3D mechanical components, including a mini robot and microcontroller casing, in Autodesk Inventor.",
+      "Programmed the automated fish feeder system for FishMate, which was awarded Best Project.",
       "Completed DataCamp courses in AI, SQL, and Data Science as part of a structured self-learning curriculum."
     ],
     "photos": [
@@ -58,7 +62,7 @@
   },
   "kombo": {
     "highlights": [
-      "Contributed to a robot project that placed 3rd in KRI (KRTMI) among 300+ teams nationwide.",
+      "Contributed to a robot project that placed 3rd in KRI (KRTMI) among 70+ teams nationwide.",
       "Designed mechanical components in Autodesk Inventor, including 3D modeling and stress analysis."
     ],
     "photos": [

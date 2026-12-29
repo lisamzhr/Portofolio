@@ -1,24 +1,45 @@
 [
   {
+    "id": "autonomous-financial-research-agent",
+    "title": "Autonomous Financial Research Agent",
+    "period": "Ongoing",
+    "tags": [
+      "ai"
+    ],
+    "tagline": "ReAct-based agent for financial research.",
+    "role": "Developer",
+    "summary": "A ReAct-based agent designed with 10+ tools and three-layer memory, using SEC filings, financial APIs, transcripts, and news.",
+    "contributions": [
+      "Designed a ReAct-based agent with 10+ tools and three-layer memory.",
+      "Uses SEC filings, financial APIs, transcripts, and news."
+    ],
+    "stack": [
+      "ReAct",
+      "SEC filings",
+      "Financial APIs",
+      "Three-layer memory"
+    ],
+    "media": [],
+    "links": []
+  },
+  {
     "id": "heimdall-lite",
     "title": "Heimdall Lite",
     "period": "Ongoing",
     "tags": [
-      "security",
-      "ai"
+      "security"
     ],
-    "tagline": "AI-assisted network intrusion detection lab.",
+    "tagline": "Suricata network intrusion detection lab.",
     "role": "Developer",
-    "summary": "A laptop-based detection lab that compares Suricata rules with a Random Forest model on malware traffic: botnet C2 beaconing, port scans, SSH brute force, and host sweeps.",
+    "summary": "A Suricata lab detecting botnet C2 beaconing, port scans, SSH brute force, and host sweeps, with custom rules, a fan-out sweep detector, and Discord alerts.",
     "contributions": [
       "Wrote custom Suricata rules.",
-      "Engineered flow features for the Random Forest model.",
+      "Built a fan-out sweep detector.",
       "Added Discord alerting in both replay and live modes."
     ],
     "stack": [
       "Suricata",
-      "Random Forest",
-      "Flow features",
+      "Fan-out sweep detector",
       "Discord alerts"
     ],
     "media": [
@@ -97,7 +118,7 @@
     {
     "id": "isyara",
     "title": "ISYARA",
-    "period": "Jun 2026",
+    "period": "May 2025",
     "tags": ["ai", "software"],
     "tagline": "Real-time BISINDO sign language translator.",
     "role": "UI/UX and frontend lead",
@@ -248,7 +269,7 @@
     "tagline": "SCARA and ferris-wheel mechanism robots.",
     "role": "Junior mechanical staff",
     "result": "3rd place, Kontes Robot Tematik Indonesia",
-    "summary": "Robots built for the national robotics contest, competing against 300+ teams.",
+    "summary": "Robots built for the national robotics contest, competing against 70+ teams.",
     "contributions": [
       "Assisted in developing SCARA-based and ferris-wheel mechanism robots with actuators.",
       "Designed and fabricated robot structures from metal, with 3-wheel and mecanum drive systems.",
